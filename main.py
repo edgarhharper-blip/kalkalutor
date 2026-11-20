@@ -10,5 +10,5 @@ while leddm >0:
     raken = str(input("regnetengn:"))
     rsstr.append(raken) 
     leddm=leddm-1
-
-    #lag en lgreie for å legge sammenregnestykkene
+#lag en lgreie for å legge sammenregn/estykkene
+print()
