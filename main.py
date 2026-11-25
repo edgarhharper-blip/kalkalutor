@@ -3,12 +3,20 @@ print("velkommen til kulelator, her skriver du inn hvor mange ledd og så hvert 
 time.sleep(1)
 leddm=int(input("hvor mange ledd?:"))
 rtstr=[]
-rsstr=[]            #den skiller imellom tall og +og- og sånt
+rsstr=[]        #den skiller imellom tall og +og- og sånt
+no=0    
 while leddm >0:
     ledd = float(input("skriv inn ledd"))
     rtstr.append(ledd)
-    raken = str(input("regnetengn:"))
-    rsstr.append(raken) 
+    if len(rtstr)<=leddm:
+        raken = str(input("regnetengn:"))
+        rsstr.append(raken) 
     leddm=leddm-1
-#lag en lgreie for å legge sammenregn/estykkene
-print()
+
+for i in rtstr:
+    if no < len(rsstr):
+        print(rtstr[no],rsstr[no])
+        no=no+1
+
+    
+
