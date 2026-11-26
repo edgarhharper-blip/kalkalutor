@@ -5,18 +5,14 @@ leddm=int(input("hvor mange ledd?:"))
 rtstr=[]
 rsstr=[]        #den skiller imellom tall og +og- og sånt
 no=0    
-while leddm >0:
+for i in range(leddm):
     ledd = float(input("skriv inn ledd"))
     rtstr.append(ledd)
-    if len(rtstr)<=leddm:
-        raken = str(input("regnetengn:"))
-        rsstr.append(raken) 
-    leddm=leddm-1
+for i in range(leddm-1):
+    raken = str(input("regnetengn:"))
+    rsstr.append(raken) 
 
 for i in rtstr:
     if no < len(rsstr):
         print(rtstr[no],rsstr[no])
-        no=no+1
-
-    
-
+    no=no+1
