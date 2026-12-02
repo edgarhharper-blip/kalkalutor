@@ -18,18 +18,16 @@ while last_regnetegn != "=":
    last_regnetegn=regnetegn_inp
 
 def comp(regnetall,regnetegn):
-   tal=len(regnetall)
+   tal=0
    svar=0
    liste=[]
-   while tal != 0:
-      liste.append(str(regnetall[tal-1]))
-
-      if regnetegn != 0:
-         liste.append(str(regnetegn[tal-1]))
-         
-
-      
-      tal=tal-1
+   while tal != len(regnetall):
+      liste.append(str(regnetall[tal]))
+      if tal < len(regnetegn):
+         liste.append(str(regnetegn[tal]))
+               
+      tal=tal+1
    liste="".join(liste)
-   svar = eval(liste)
+   svar = eval(liste) #bare så dere vet d så kan man gjøre denne oppgaven med to linjer kode med eval
    return svar
+print(comp(regnetall_liste,regnetegn_liste))
