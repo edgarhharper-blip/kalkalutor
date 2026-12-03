@@ -16,18 +16,22 @@ print("dette er kalkulatoren men enda bedre!!!!")
 time.sleep(1)
 print("skriv inn regnestykket ditt og stopp med ","=")
 time.sleep(1)
-print("regnetegn som du kan bruke: + , - , *")
+print("regnetegn som du kan bruke: + , - , *, **")
 last_regnetegn=""
+hist=[]
 regnetegn_liste=[]
 regnetall_liste=[]
-
 while last_regnetegn != "=":
    time.sleep(0.5)
-   regnetall_inp=int(input("tall:"))
-   regnetall_liste.append(regnetall_inp)
-   regnetegn_inp=str(input("regnetegn eller = for å avslutte:"))
-   if regnetegn_inp != "=":
-      regnetegn_liste.append(regnetegn_inp)
-   last_regnetegn=regnetegn_inp
-
-print(comp(regnetall_liste,regnetegn_liste))
+   regnetall_inp=input("tall:")
+   if regnetall_inp == "h":
+      print(hist)
+   else:
+      regnetall_liste.append(regnetall_inp)
+      hist.append(regnetall_inp)
+      regnetegn_inp=str(input("regnetegn eller = for å avslutte:"))
+      if regnetegn_inp != "=":
+         regnetegn_liste.append(regnetegn_inp)
+      last_regnetegn=regnetegn_inp
+      
+      print(comp(regnetall_liste,regnetegn_liste))
