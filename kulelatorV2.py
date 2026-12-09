@@ -31,7 +31,10 @@ while last_regnetegn != "=":
       hist.append(regnetall_inp)
       regnetegn_inp=str(input("regnetegn eller = for å avslutte:"))
       if regnetegn_inp != "=":
-         regnetegn_liste.append(regnetegn_inp)
-      last_regnetegn=regnetegn_inp
-      
-      print(comp(regnetall_liste,regnetegn_liste))
+         if regnetegn_inp == "%":
+            print("jeg kan ikke det enda")      #dette er egntlig bare for å hindre å misvise brukeren til å tro at det går ant å regne prosent
+         else:
+            regnetegn_liste.append(regnetegn_inp)
+      else:
+         print(comp(regnetall_liste,regnetegn_liste))
+         fortsett=int(input("fortsett med svar(1) eller nytt regnestykke (2)"))     #dette er starten på å fortsette, den skal legge last_regnetegn inn og ta den derfra
